@@ -1,4 +1,4 @@
-// Globard PWA Service Worker — Push Notifications + Offline Support
+// Globrd PWA Service Worker — Push Notifications + Offline Support
 const CACHE_NAME = 'globard-v2';
 const APP_SHELL = [
   '/',
@@ -100,13 +100,13 @@ self.addEventListener('push', (event) => {
   } catch (err) {
     // If the push data is a plain string instead of JSON
     try {
-      data = { title: 'Globard', body: event.data ? event.data.text() : 'New secure transmission' };
+      data = { title: 'Globrd', body: event.data ? event.data.text() : 'New secure transmission' };
     } catch (e) {
-      data = { title: 'Globard', body: 'New secure transmission' };
+      data = { title: 'Globrd', body: 'New secure transmission' };
     }
   }
 
-  const title = data.title || 'Globard';
+  const title = data.title || 'Globrd';
   const options = {
     body: data.body || 'You have a new message',
     // Use the dynamic sender icon (profile pic or initials) if provided, otherwise fallback to app icon

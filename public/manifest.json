@@ -1,7 +1,7 @@
 {
-  "name": "Globard Intelligence Terminal",
-  "short_name": "Globard",
-  "description": "Globard XAU/USD Trading Intelligence",
+  "name": "Globrd Intelligence Terminal",
+  "short_name": "Globrd",
+  "description": "Globrd XAU/USD Trading Intelligence",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

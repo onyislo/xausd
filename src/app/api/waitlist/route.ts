@@ -11,7 +11,7 @@ const emailHtml = (email: string) => `<!DOCTYPE html>
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Globard — You're on the Waitlist</title>
+<title>Globrd — You're on the Waitlist</title>
 </head>
 <body style="margin:0;padding:0;background:#0a0e17;font-family:'Helvetica Neue',Arial,sans-serif;">
   <table width="100%" cellpadding="0" cellspacing="0" style="background:#0a0e17;padding:40px 16px;">
@@ -26,7 +26,7 @@ const emailHtml = (email: string) => `<!DOCTYPE html>
           <div style="display:inline-block;width:56px;height:56px;border-radius:14px;background:linear-gradient(135deg,#f5c451,#b8860b);margin-bottom:20px;line-height:56px;text-align:center;">
             <span style="font-size:24px;line-height:56px;display:inline-block;">▦</span>
           </div>
-          <div style="font-size:13px;letter-spacing:0.22em;color:#f5c451;text-transform:uppercase;font-weight:800;margin-bottom:6px;">Globard</div>
+          <div style="font-size:13px;letter-spacing:0.22em;color:#f5c451;text-transform:uppercase;font-weight:800;margin-bottom:6px;">Globrd</div>
           <div style="font-size:10px;letter-spacing:0.16em;color:#4a5568;text-transform:uppercase;">XAU/USD Intelligence Terminal</div>
         </td></tr>
         
@@ -37,7 +37,7 @@ const emailHtml = (email: string) => `<!DOCTYPE html>
         <tr><td style="padding:40px;">
           <h1 style="font-size:24px;font-weight:800;color:#ffffff;margin:0 0 8px;letter-spacing:-0.02em;">You're on the list 🏆</h1>
           <p style="font-size:14px;color:#6b7a8d;line-height:1.8;margin:0 0 32px;">
-            Welcome to Globard early access. You've secured a priority spot ahead of our official launch. Here's what's waiting for you inside the terminal:
+            Welcome to Globrd early access. You've secured a priority spot ahead of our official launch. Here's what's waiting for you inside the terminal:
           </p>
           
           <!-- Features Grid -->
@@ -134,11 +134,11 @@ export async function POST(req: NextRequest) {
           pass: zohoPassword,
         },
         body: JSON.stringify({
-          sender: { name: 'Globard', email: 'no.reply@globoard.mic3solutiongroup.com' }, // Updated to match verified Brevo sender
+          sender: { name: 'Globrd', email: 'no.reply@globoard.mic3solutiongroup.com' }, // Updated to match verified Brevo sender
           to: [{ email }],
-          subject: "You're on the Globard Waitlist — Access Coming Soon",
+          subject: "You're on the Globrd Waitlist — Access Coming Soon",
           htmlContent: emailHtml(email),
-          textContent: `You're on the Globard Waitlist!\n\nWelcome to Globard early access. You've secured a priority spot ahead of our official launch.\n\nYour reserved email: ${email}\n\n© 2026 Globard. All rights reserved.`,
+          textContent: `You're on the Globrd Waitlist!\n\nWelcome to Globrd early access. You've secured a priority spot ahead of our official launch.\n\nYour reserved email: ${email}\n\n© 2026 Globrd. All rights reserved.`,
         }),
       });
 

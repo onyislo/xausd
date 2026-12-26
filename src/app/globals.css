@@ -430,3 +430,67 @@ h4,
 [data-theme='light'] .hover\:border-slate-700\/50:hover {
   border-color: #94a3b8 !important;
 }
+
+/* ─────────────────────────────────────────────────────────────────
+   LIGHT MODE — Comms (messages, bubbles, menus, inputs)
+   ───────────────────────────────────────────────────────────────── */
+
+[data-theme='light'] .bg-\[\#161b22\],
+[data-theme='light'] .bg-\[\#161b22\]\/80 {
+  background-color: #e8ecf4 !important;
+}
+
+[data-theme='light'] .bg-\[\#241d0b\] {
+  background-color: #fdf6e3 !important;
+}
+
+[data-theme='light'] .text-yellow-50\/90 {
+  color: #4a3800 !important;
+}
+
+[data-theme='light'] .bg-\[\#1c212d\] {
+  background-color: #ffffff !important;
+}
+
+[data-theme='light'] .bg-\[\#0a0e17\]\/80,
+[data-theme='light'] .bg-\[\#0a0e17\]\/95 {
+  background-color: #eef2f7 !important;
+}
+
+[data-theme='light'] .bg-\[\#0f1420\]\/80,
+[data-theme='light'] .bg-\[\#0f1420\]\/95 {
+  background-color: #ffffff !important;
+}
+
+[data-theme='light'] .bg-black\/20,
+[data-theme='light'] .bg-black\/30,
+[data-theme='light'] .bg-black\/40 {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+}
+
+[data-theme='light'] .border-yellow-500\/20,
+[data-theme='light'] .border-yellow-500\/30 {
+  border-color: rgba(184, 134, 11, 0.35) !important;
+}
+
+[data-theme='light'] .text-white\/40 {
+  color: #64748b !important;
+}
+
+[data-theme='light'] .hover\:text-white:hover {
+  color: #0a0e17 !important;
+}
+
+[data-theme='light'] .hover\:bg-white\/5:hover,
+[data-theme='light'] .hover\:bg-slate-800:hover {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+}
+
+[data-theme='light'] .text-slate-200.hover\:bg-white\/5,
+[data-theme='light'] .bg-\[\#1c212d\] .text-slate-200 {
+  color: #0f172a !important;
+}
+
+[data-theme='light'] .placeholder\:text-slate-600::placeholder {
+  color: #94a3b8 !important;
+}

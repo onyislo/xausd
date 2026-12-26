@@ -111,7 +111,7 @@ export default function MessageItem({ msg, currentUserId, contactAvatar, contact
         >
           <div className={`px-4 py-2.5 rounded-[18px] text-[13px] leading-relaxed shadow-sm relative overflow-hidden ${isSelf ? 'bg-[#241d0b] text-yellow-50/90 rounded-br-none border border-yellow-500/20' : 'bg-[#161b22] text-slate-200 rounded-bl-none border border-slate-700/30'}`}>
             <div className="absolute top-0 right-0 h-8 w-8 bg-gradient-to-bl from-black/40 to-transparent opacity-0 group-hover/bubble:opacity-100 transition-opacity pointer-events-none z-10 max-md:hidden" />
-            <button onClick={toggleMenu} className="absolute top-0.5 right-0.5 p-1 text-white/40 hover:text-white transition-all opacity-0 group-hover/bubble:opacity-100 max-md:hidden z-20"><ChevronDown size={16} /></button>
+            <button onClick={toggleMenu} className="absolute top-0.5 right-0.5 p-1 text-slate-400 hover:text-slate-700 transition-all opacity-0 group-hover/bubble:opacity-100 max-md:hidden z-20"><ChevronDown size={16} /></button>
 
             {msg.reply_to && (
               <div className="mb-2 p-2 bg-black/30 rounded-lg border-l-4 border-yellow-500/50 text-[11px] opacity-80 truncate">

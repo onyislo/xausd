@@ -54,7 +54,7 @@ export default function HomePage() {
                 <circle cx="22" cy="11" r="2.2" fill="#f5c451"/>
               </svg>
             </div>
-            <span style={{ fontFamily: "'Chakra Petch',sans-serif", fontWeight: 800, fontSize: '32px', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#f5c451' }}>Globard</span>
+            <span style={{ fontFamily: "'Chakra Petch',sans-serif", fontWeight: 800, fontSize: '32px', letterSpacing: '0.12em', textTransform: 'uppercase', color: '#f5c451' }}>Globrd</span>
           </div>
           <div style={{ position: 'absolute', bottom: '60px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '16px', animation: 'fade-in 1s ease-out 0.5s both' }}>
             <div style={{ width: '24px', height: '24px', border: '2px solid rgba(245,196,81,0.15)', borderTop: '2px solid #f5c451', borderRadius: '50%', animation: 'spin 0.8s linear infinite' }} />
@@ -96,7 +96,7 @@ export default function HomePage() {
               <polyline points="8,22 12,17 16,19 22,11" stroke="#f5c451" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>
               <circle cx="22" cy="11" r="2.2" fill="#f5c451"/>
             </svg>
-            <span style={{ fontFamily: "'Chakra Petch',sans-serif", fontWeight: 700, fontSize: '13px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#f5c451' }}>Globard</span>
+            <span style={{ fontFamily: "'Chakra Petch',sans-serif", fontWeight: 700, fontSize: '13px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#f5c451' }}>Globrd</span>
           </div>
           <button onClick={() => setNav(false)} style={{ background: 'none', border: 'none', color: txtSec, cursor: 'pointer', padding: '4px' }}>
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -151,7 +151,7 @@ export default function HomePage() {
                 <polyline points="8,22 12,17 16,19 22,11" stroke="#f5c451" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>
                 <circle cx="22" cy="11" r="2.2" fill="#f5c451"/>
               </svg>
-              <span style={{ fontFamily: "'Chakra Petch',sans-serif", fontWeight: 700, fontSize: '14px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#f5c451' }}>Globard</span>
+              <span style={{ fontFamily: "'Chakra Petch',sans-serif", fontWeight: 700, fontSize: '14px', letterSpacing: '0.1em', textTransform: 'uppercase', color: '#f5c451' }}>Globrd</span>
             </div>
           </div>
 
@@ -342,7 +342,7 @@ export default function HomePage() {
                   <polyline points="8,22 12,17 16,19 22,11" stroke={gold} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"/>
                   <circle cx="22" cy="11" r="2.2" fill={gold}/>
                 </svg>
-                <span style={{ fontFamily: "'Chakra Petch',sans-serif", fontWeight: 800, fontSize: '14px', letterSpacing: '0.1em', textTransform: 'uppercase', color: gold }}>Globard</span>
+                <span style={{ fontFamily: "'Chakra Petch',sans-serif", fontWeight: 800, fontSize: '14px', letterSpacing: '0.1em', textTransform: 'uppercase', color: gold }}>Globrd</span>
               </div>
               <p style={{ fontSize: '13px', color: txtMuted, lineHeight: 1.75, maxWidth: '260px', margin: 0 }}>
                 A professional XAU/USD intelligence terminal. Real-time data, macro analysis and market insights in one place.
@@ -384,7 +384,7 @@ export default function HomePage() {
           {/* Divider */}
           <div style={{ borderTop: `1px solid ${border}`, paddingTop: '24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px' }}>
             <p style={{ fontSize: '11px', color: txtMuted, letterSpacing: '0.06em', margin: 0 }}>
-              © 2025 Globard. All rights reserved.
+              © 2025 Globrd. All rights reserved.
             </p>
             <p style={{ fontSize: '11px', color: txtMuted, margin: 0 }}>
               Trading involves risk. Past performance is not indicative of future results.
