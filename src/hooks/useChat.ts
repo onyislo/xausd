@@ -817,7 +817,7 @@ export function useChat() {
       if (!mergedTypingStatus[channelId].some(u => u.id === AI_SYSTEM_ID)) {
         mergedTypingStatus[channelId].push({
           id: AI_SYSTEM_ID,
-          username: "Globard Terminal AI Assistant",
+          username: "Globrd Terminal AI Assistant",
           avatarUrl: "/logo.svg" // Use the project logo or a specific AI avatar
         });
       }

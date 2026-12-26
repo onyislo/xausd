@@ -190,7 +190,7 @@ export default function Sidebar({ hideMobileTrigger = false }: { hideMobileTrigg
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 16px', marginBottom: '24px' }}>
           <Link href="/" onClick={() => setMobileOpen(false)} style={{ display: 'flex', alignItems: 'center', gap: '10px', textDecoration: 'none' }}>
             <HexLogo size={24} color={gold} />
-            <span style={{ fontSize: '13px', fontWeight: 800, letterSpacing: '0.1em', textTransform: 'uppercase', color: gold, fontFamily: "'Chakra Petch',sans-serif" }}>Globard</span>
+            <span style={{ fontSize: '13px', fontWeight: 800, letterSpacing: '0.1em', textTransform: 'uppercase', color: gold, fontFamily: "'Chakra Petch',sans-serif" }}>Globrd</span>
           </Link>
           <button onClick={() => setMobileOpen(false)} style={{ background: 'none', border: 'none', color: txtSec, cursor: 'pointer', padding: '4px' }}>
             <X size={20} />

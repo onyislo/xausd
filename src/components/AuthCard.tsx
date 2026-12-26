@@ -69,7 +69,7 @@ export default function AuthCard({ mode, fields, onSubmit, loading, error, succe
             fontFamily: "'Chakra Petch', sans-serif",
             fontSize: '12px', fontWeight: 700, letterSpacing: '0.18em',
             textTransform: 'uppercase', color: '#f5c451', marginBottom: '2px',
-          }}>Globard</h1>
+          }}>Globrd</h1>
           <p style={{ fontSize: '10px', color: '#4a5568', letterSpacing: '0.12em', textTransform: 'uppercase' }}>
             XAU/USD Terminal
           </p>

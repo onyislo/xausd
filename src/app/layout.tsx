@@ -19,13 +19,13 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Globard",
+  title: "Globrd",
   description: "Real-time gold market analytics, AI-powered trade insights, and geopolitical intelligence for professional XAU/USD traders.",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "Globard",
+    title: "Globrd",
   },
   icons: {
     icon: [

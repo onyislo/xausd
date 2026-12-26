@@ -290,7 +290,7 @@ function CommsContent() {
           ${activeChat ? 'hidden md:flex' : 'flex'}
         `}>
           <div className="absolute bottom-0 left-0 right-0 h-[1px] bg-gradient-to-r from-transparent via-yellow-500/60 to-transparent" />
-          <h1 className="text-[16px] font-black tracking-widest text-yellow-500 uppercase max-md:text-[13px]">Globard | Comms</h1>
+          <h1 className="text-[16px] font-black tracking-widest text-yellow-500 uppercase max-md:text-[13px]">Globrd | Comms</h1>
           <div className="flex items-center gap-3"><HeaderPrice /></div>
         </header>
 
@@ -643,12 +643,12 @@ function CommsContent() {
       {/* FLOATING AI BUBBLE (WhatsApp style) */}
       {!activeChat && (
         <button
-          onClick={() => onStartDM('14a09105-4817-44a5-afae-f2fc26441d13', 'Globard Terminal AI Assistant')}
+          onClick={() => onStartDM('14a09105-4817-44a5-afae-f2fc26441d13', 'Globrd Terminal AI Assistant')}
           className="fixed bottom-24 right-6 w-14 h-14 bg-yellow-500 rounded-full shadow-[0_8px_32px_rgba(245,196,81,0.4)] flex items-center justify-center z-[4000] active:scale-90 transition-all border-2 border-yellow-400/50 group"
           title="Quick AI Intel"
         >
           <div className="absolute -top-1 -right-1 w-4 h-4 bg-green-500 rounded-full border-2 border-[#0a0e17] z-10" />
-          <img src="/logo.svg" className="w-8 h-8 group-hover:scale-110 transition-transform" alt="Globard AI" />
+          <img src="/logo.svg" className="w-8 h-8 group-hover:scale-110 transition-transform" alt="Globrd AI" />
         </button>
       )}
 
@@ -758,137 +758,3 @@ export default function CommsPage() {
   );
 }
 
-      {incomingRing && !activeCall && (
-        <div className="fixed inset-0 z-[6000] flex items-center justify-center bg-black/60 backdrop-blur-md animate-in fade-in duration-200">
-          <div className="relative flex flex-col items-center gap-6 bg-[#0f1420] border border-yellow-500/30 rounded-3xl p-10 shadow-[0_0_80px_rgba(0,0,0,0.9)] w-[320px] animate-in zoom-in-95 duration-200">
-            <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-yellow-500/60 to-transparent rounded-t-3xl" />
-            <div className="relative">
-              <span className="absolute inset-0 rounded-full bg-yellow-500/20 animate-ping" />
-              <div className="w-24 h-24 rounded-full bg-yellow-500/10 border-2 border-yellow-500/50 flex items-center justify-center text-3xl font-black text-yellow-400">
-                {incomingRing.callerName[0]?.toUpperCase()}
-              </div>
-            </div>
-            <div className="flex flex-col items-center gap-1 text-center">
-              <p className="text-white text-lg font-black uppercase tracking-widest">{incomingRing.callerName}</p>
-              <div className="flex items-center gap-2">
-                <Phone size={11} className="text-yellow-400 animate-pulse" />
-                <p className="text-yellow-400 text-xs font-bold uppercase tracking-widest animate-pulse">Incoming Call...</p>
-              </div>
-            </div>
-            <div className="flex gap-4 w-full">
-              <button
-                onClick={() => { setActiveCall({ roomId: incomingRing.roomId, isIncoming: true, targetId: incomingRing.callerId, targetName: incomingRing.callerName }); setIncomingRing(null); }}
-                className="flex-1 py-3 bg-green-500 hover:bg-green-400 text-[#1a1200] font-black tracking-widest uppercase text-[10px] rounded-xl transition-all active:scale-95 shadow-[0_0_15px_rgba(34,197,94,0.3)]"
-              >Accept</button>
-              <button
-                onClick={() => { supabase.channel(`calls:${incomingRing.callerId}`).send({ type: 'broadcast', event: 'cancel_ring', payload: {} }); setIncomingRing(null); }}
-                className="flex-1 py-3 bg-slate-800 hover:bg-red-500/20 border border-slate-700 hover:border-red-500/30 text-slate-400 hover:text-red-400 font-black tracking-widest uppercase text-[10px] rounded-xl transition-all active:scale-95"
-              >Decline</button>
-            </div>
-          </div>
-        </div>
-      )}
-
-      {activeCall && (
-        <PhoneCall
-          roomId={activeCall.roomId}
-          isIncoming={activeCall.isIncoming}
-          targetName={activeCall.targetName}
-          targetId={activeCall.targetId}
-          currentUserId={currentUser?.id}
-          onEndCall={() => {
-            setActiveCall(null);
-            if (currentUser) supabase.from('call_logs')
-              .select('*, caller:profiles!caller_id(username), callee:profiles!callee_id(username)')
-              .or(`caller_id.eq.${currentUser.id},callee_id.eq.${currentUser.id}`)
-              .order('created_at', { ascending: false }).limit(20)
-              .then(({ data }) => { if (data) setCallHistory(data); });
-          }}
-        />
-      )}
-
-      {devToast && (
-        <div className="fixed top-4 left-1/2 -translate-x-1/2 z-[3000] animate-in slide-in-from-top-3 fade-in duration-200">
-          <div className="bg-[#0f1420] border border-yellow-500/30 rounded-xl shadow-[0_8px_32px_rgba(0,0,0,0.6),0_0_40px_rgba(245,196,81,0.05)] overflow-hidden backdrop-blur-xl">
-            <div className="flex items-center gap-2.5 px-5 py-3">
-              <div className="w-7 h-7 rounded-lg bg-yellow-500/10 border border-yellow-500/25 flex items-center justify-center shrink-0">
-                <Clock size={13} className="text-yellow-500" />
-              </div>
-              <div>
-                <p className="text-[11px] font-black text-yellow-500 uppercase tracking-[0.15em] leading-tight">In Development</p>
-                <p className="text-[9px] text-slate-500 font-medium tracking-wider">Feature coming soon</p>
-              </div>
-            </div>
-            <div className="h-[2px] bg-slate-800/50">
-              <div className="h-full bg-gradient-to-r from-yellow-500 to-yellow-600" style={{ animation: 'dev-toast-progress 2s linear forwards' }} />
-            </div>
-          </div>
-        </div>
-      )}
-      {copied && (
-        <div className="fixed top-20 left-1/2 -translate-x-1/2 z-[3000] bg-green-500/90 text-white px-6 py-3 rounded-xl text-[12px] font-bold tracking-widest uppercase shadow-[0_10px_40px_rgba(34,197,94,0.3)] border border-green-400/30 animate-in fade-in slide-in-from-top-4 duration-300 backdrop-blur-md flex items-center gap-2">
-          <LinkIcon size={16} /> Invite Link Copied
-        </div>
-      )}
-
-    </main>
-  );
-}
-
-export default function CommsPage() {
-  return (
-    <div
-      onContextMenu={(e) => isSelf && onContextMenu(e)}
-      className={`flex flex-col ${isSelf ? 'items-end' : 'items-start'} group animate-in fade-in slide-in-from-bottom-2 duration-300`}
-    >
-      <div className={`flex max-w-[80%] ${isSelf ? 'flex-row-reverse' : 'flex-row'} items-end gap-2.5`}>
-        {!isSelf && (
-          <div className="w-8 h-8 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center shrink-0 mb-1 shadow-inner overflow-hidden"
-            style={{ background: '#1e293b', border: '1px solid rgba(148,163,184,0.2)' }}>
-            {contactAvatar ? (
-              <img src={contactAvatar} className="w-full h-full object-cover" alt="" />
-            ) : (
-              <span className="text-[10px] font-bold" style={{ color: '#94a3b8' }}>{contactName?.[0]?.toUpperCase() || '?'}</span>
-            )}
-          </div>
-        )}
-        <div className="relative group/bubble">
-          <div
-            className={`px-4 py-2.5 rounded-[20px] text-[12px] leading-relaxed font-medium transition-all ${
-              isSelf
-                ? 'bg-gradient-to-br from-yellow-400 to-yellow-600 text-[#1a1200] rounded-br-none shadow-[0_4px_15px_rgba(245,196,81,0.15)] hover:shadow-[0_4px_20px_rgba(245,196,81,0.25)]'
-                : 'rounded-bl-none shadow-lg'
-            }`}
-            style={!isSelf ? {
-              background: '#1e2d42',
-              color: '#f1f5f9',
-              border: '1px solid rgba(148,163,184,0.15)',
-            } : undefined}
-          >
-            {msg.text}
-          </div>
-
-          {isSelf && msg.id && (
-            <button
-              onClick={() => onDelete(msg.id)}
-              className="absolute -left-10 top-1/2 -translate-y-1/2 p-2 bg-red-500/5 text-red-500/20 hover:text-red-500 hover:bg-red-500/10 rounded-xl opacity-0 group-hover/bubble:opacity-100 transition-all duration-200"
-              title="Delete Message"
-            >
-              <Trash2 size={13} />
-            </button>
-          )}
-        </div>
-      </div>
-      <div className={`flex items-center gap-1.5 mt-1.5 px-1 ${isSelf ? 'mr-1' : 'ml-11'}`}>
-        <span className="text-[9px] font-bold uppercase tracking-widest"
-          style={{ color: '#64748b' }}>
-          {msg.time}
-        </span>
-        {isSelf && <div className="w-1 h-1 bg-yellow-500/40 rounded-full" />}
-      </div>
-    </div>
-    <Suspense fallback={<div className="flex h-screen items-center justify-center bg-[#0a0e17]"><div className="w-8 h-8 border-2 border-yellow-500/20 border-t-yellow-500 rounded-full animate-spin" /></div>}>
-      <CommsContent />
-    </Suspense>
-  );
-}
